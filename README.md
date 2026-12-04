@@ -28,7 +28,7 @@ The debugger payloads are built into the exe. Nothing to download, nothing to pu
 <br>
 
 <p align="center">
-  <a href="PUT_YOUR_YOUTUBE_LINK_HERE">
+  <a href="https://youtu.be/BhygExX7-cw">
     <img src="https://img.shields.io/badge/▶%20Watch%20the%20full%20setup%20guide-YouTube-ff0000?style=for-the-badge" alt="Watch the setup guide on YouTube">
   </a>
 </p>
@@ -55,8 +55,8 @@ If you would rather watch than read, the whole thing is on video — downloading
 payload, connecting, and every feature in use.
 
 <p align="center">
-  <a href="PUT_YOUR_YOUTUBE_LINK_HERE">
-    <img src="https://img.youtube.com/vi/PUT_YOUR_VIDEO_ID_HERE/maxresdefault.jpg" width="640" alt="Setup guide video">
+  <a href="https://youtu.be/BhygExX7-cw">
+    <img src="https://img.youtube.com/vi/BhygExX7-cw/maxresdefault.jpg" width="640" alt="Setup guide video">
   </a>
 </p>
 
