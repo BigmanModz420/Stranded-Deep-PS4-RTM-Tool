@@ -2,7 +2,7 @@
   <img src="icon.png" width="190" alt="Stranded Deep PS4 RTM Tool">
 </p>
 
-<h1 align="center">Stranded Deep PS4 — RTM Tool</h1>
+<h1 align="center">Stranded Deep PS4/PS5 — RTM Tool</h1>
 <p align="center"><b>with in-game Mod Menu</b></p>
 
 <p align="center">
