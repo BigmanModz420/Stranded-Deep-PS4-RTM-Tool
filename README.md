@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/PS4-tested-2e687c">
+  <img src="https://img.shields.io/badge/PS5-works%20in%20BC-4b7bbd">
   <img src="https://img.shields.io/badge/title%20id-CUSA18449-2e687c">
   <img src="https://img.shields.io/badge/game%20version-1.14%20only-e3b873">
   <img src="https://img.shields.io/badge/offline%20play-only-7cfc00">
@@ -76,9 +78,16 @@ to install — it is one file, put it wherever you like and run it.
 
 # What you need
 
+**On PS4**
 - A jailbroken PS4 with **GoldHEN**, or any payload loader
+
+**On PS5**
+- A jailbroken PS5 running the **PS4 version** of the game, and **ps5debug-ng** loaded on the
+  console yourself. You do not send a payload from this tool — see below
+
+**Either way**
 - **Stranded Deep version 1.14**
-- A Windows PC on the **same network** as the PS4
+- A Windows PC on the **same network** as the console
 - .NET Framework 4.8 — already on Windows 10 and 11
 
 That is the lot. Everything else is inside the exe.
@@ -87,7 +96,13 @@ That is the lot. Everything else is inside the exe.
 
 # Setting it up
 
-### 1 · Find your PS4's IP
+> ### On a PS5, skip steps 3 and 4
+> Load **ps5debug-ng** on the console yourself first. Then it is just: type the IP, start the
+> game, press **Connect**. The payloads built into this tool are **PS4 ones** — sending one to a
+> PS5 will not work. Connect finds ps5debug on its own, because it answers on the same port as
+> ps4debug.
+
+### 1 · Find your console's IP
 
 **Settings → Network → View Connection Status**
 
@@ -110,7 +125,7 @@ It looks like `192.168.0.5`.
 | **ps4debug v1.1.19** — Ctn & SiSTRo | the original, if NG will not load for you |
 | **Frame4 v0.4.6** — DeathRGH | a different debugger, Connect finds it on its own |
 
-Wait for the PS4 to say it has loaded.
+Wait for the console to say it has loaded.
 
 > **Once per console boot**, not every time you open the tool.
 
@@ -203,13 +218,16 @@ instead of the PC.
 The icons are the console's **own** — no image file is copied to your PS4, and it is not tied to
 a firmware.
 
+> **On PS5 the messages still appear, but with the system's default icon.** The custom-icon route
+> is PS4-specific, so the tool quietly falls back to the debugger's own notification instead.
+
 <br>
 
 # If something does not work
 
 | It says | What to do |
 |:--|:--|
-| **No answer from 192.168.0.5** | Console asleep, IP wrong, or no payload sent. Do step 4 again — try another payload if the first will not load |
+| **No answer from 192.168.0.5** | Console asleep, IP wrong, or no payload sent. Do step 4 again — try another payload if the first will not load. **On PS5**, check ps5debug-ng is actually running |
 | **Connected, but no game is running** | Start Stranded Deep, then Connect again |
 | **No player yet — load into the world first** | You are on the menu or a loading screen |
 | **this is NOT CUSA18449** | Different game. This tool is Stranded Deep only |
@@ -240,6 +258,9 @@ back every time the tool opens, so your own marks stay — delete a line to put 
 # Honest notes
 
 - **Game version 1.14 only.** Other versions have different addresses.
+- **PS5 works, but has had far less testing than PS4.** It runs the same PS4 build of the game, so
+  everything lines up — cheats, spawning and the in-game menu have all been confirmed working.
+  Notifications arrive without the custom icons.
 - **Offline and private play.** Do not take this online.
 - Payload goes once per console boot, not once per session.
 - The in-game menu needs the tool open and connected.
