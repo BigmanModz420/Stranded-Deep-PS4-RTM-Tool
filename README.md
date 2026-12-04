@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-Real-time modding for <b>Stranded Deep</b> on a jailbroken PS4 — with a mod menu that draws
+Real-time modding for <b>Stranded Deep</b> on a jailbroken PS4/PS5 — with a mod menu that draws
 <b>inside the game</b>, so you can use it from the controller.
 </p>
 
