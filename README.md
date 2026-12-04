@@ -338,6 +338,7 @@ system notification if it cannot set itself up.
 | **Ctn & SiSTRo** | ps4debug v1.1.19 |
 | **DeathRGH** | Frame4 v0.4.6 |
 | **ps4debug** / **libdebug** | the debugger this is built on |
+Big up my ps5 tester he tested ps5 and works all thanks to him for trying the ps5.
 
 <p align="center"><sub>Stranded Deep is a trademark of Beam Team Games. This tool is not
 affiliated with or endorsed by them.</sub></p>
